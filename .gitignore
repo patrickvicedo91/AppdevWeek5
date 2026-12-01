@@ -1,0 +1,4 @@
+﻿*.apk
+*.zip
+build/
+.dart_tool/
